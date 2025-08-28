@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Aprender Angular 20",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "title": "Configurar json-server",
+      "completed": true
+    }
+  ]
+}
