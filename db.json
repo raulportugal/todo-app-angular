@@ -3,12 +3,12 @@
     {
       "id": "1",
       "title": "Aprender Angular 20",
-      "completed": true
+      "completed": false
     },
     {
       "id": "2",
       "title": "Configurar json-server",
-      "completed": true
+      "completed": false
     }
   ]
 }

@@ -10,8 +10,7 @@ export const appConfig: ApplicationConfig = {
     provideBrowserGlobalErrorListeners(),
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes),
-    provideHttpClient(), // ✅ IMPORTANTE: agrega esto
-    provideAnimationsAsync()  // ✅ habilita animaciones Material
+    provideHttpClient() // ✅ IMPORTANTE: agrega esto
 
   ]
 };
